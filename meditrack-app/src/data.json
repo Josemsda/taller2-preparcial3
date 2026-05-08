@@ -1,0 +1,12 @@
+[
+  { "id": 1, "nombre": "Clínica Norte", "ciudad": "Bogotá", "capacidad": 120, "estado": "Operativa", "descripcion": "Clínica de alta complejidad con unidad de cuidados intensivos." },
+  { "id": 2, "nombre": "Centro Médico Sur", "ciudad": "Cali", "capacidad": 80, "estado": "Mantenimiento", "descripcion": "Renovación de equipos de imagenología y sistemas eléctricos." },
+  { "id": 3, "nombre": "Clínica El Bosque", "ciudad": "Medellín", "capacidad": 200, "estado": "Operativa", "descripcion": "Especializada en cirugías cardiovasculares y ortopedia." },
+  { "id": 4, "nombre": "Centro Salud Pacífico", "ciudad": "Buenaventura", "capacidad": 50, "estado": "Cerrada", "descripcion": "Temporalmente cerrada por reestructuración administrativa." },
+  { "id": 5, "nombre": "Clínica Los Andes", "ciudad": "Manizales", "capacidad": 95, "estado": "Operativa", "descripcion": "Atención ambulatoria y urgencias las 24 horas." },
+  { "id": 6, "nombre": "Hospital del Café", "ciudad": "Armenia", "capacidad": 110, "estado": "Operativa", "descripcion": "Referente regional en pediatría y ginecología." },
+  { "id": 7, "nombre": "Clínica Santa Rosa", "ciudad": "Pereira", "capacidad": 75, "estado": "Mantenimiento", "descripcion": "Actualización de sistemas de ventilación y aire médico." },
+  { "id": 8, "nombre": "Centro Médico Caribe", "ciudad": "Barranquilla", "capacidad": 160, "estado": "Operativa", "descripcion": "Mayor centro de trasplantes de la costa Atlántica." },
+  { "id": 9, "nombre": "Clínica San Jorge", "ciudad": "Pasto", "capacidad": 60, "estado": "Cerrada", "descripcion": "Cerrada por obras de ampliación y modernización." },
+  { "id": 10, "nombre": "Instituto Médico Central", "ciudad": "Bucaramanga", "capacidad": 140, "estado": "Operativa", "descripcion": "Especializado en neurología y rehabilitación física." }
+]
